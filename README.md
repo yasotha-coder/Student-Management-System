@@ -25,6 +25,7 @@ Technologies Used
 Project Structure
 
 Student-Management-System/
+
 ├── Main.java
 └── README.md
 
