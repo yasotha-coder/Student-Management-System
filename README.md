@@ -65,6 +65,12 @@ Learning Outcomes
 - Handling files and exceptions
 - Validating user input
 
+  Output Screenshots
+
+The following PDF contains sample output screens demonstrating the Student Management System operations, including searching, updating, deleting, and exiting.
+
+"View Output Screenshots (PDF)" (screenshot.pdf)
+
 Author
 
 Yasotha
