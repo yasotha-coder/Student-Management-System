@@ -69,7 +69,7 @@ Learning Outcomes
 
 The following PDF contains sample output screens demonstrating the Student Management System operations, including searching, updating, deleting, and exiting.
 
-"View Output Screenshots (PDF)" Student-Management-System/screenshot.pdf
+"View Output Screenshots (PDF)" (./screenshot.pdf)
 
 Author
 
